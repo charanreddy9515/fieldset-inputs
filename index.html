@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fieldset & Inputs</title>
+</head>
+<style>
+
+</style>
+
+<body>
+    <form>
+    <h1>
+        Demonstrating Fieldsets with Tables
+    </h1>
+    <p>The example shows how fieldsets can be used to group tables and form elements.</p>
+    <fieldset>
+        <legend>Personal Information</legend>
+        <table border="1">
+            <th colspan="2">Contact Details</th>
+            <tr>
+                <td>First Name:</td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+            <tr>
+                <td>Last Name:</td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+            <tr>
+                <td>Email:</td>
+                <td>
+                    <input type="email">
+                </td>
+            </tr>
+            <tr>
+                <td>Phone:</td>
+                <td>
+                    <input type="number">
+                </td>
+            </tr>
+        </table>
+    </fieldset>
+    <fieldset>
+        <legend>Address Information</legend>
+        <table border="1">
+            <th colspan="2">Mailing Address</th>
+            <tr>
+                <td>Street:</td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+            <tr>
+                <td>City:</td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+            <tr>
+                <td>State/Province:</td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+            <tr>
+                <td>Postalcode:</td>
+                <td>
+                    <input type="number">
+                </td>
+            </tr>
+            <tr>
+                <td>Country:</td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+        </table>
+    </fieldset>
+    <fieldset>
+        <legend>Employment History</legend>
+        <p>Please list your last two employers:</p>
+        <table border="1">
+            <th colspan="2">Most Recent Employer</th>
+            <tr>
+                <td>Company Name:</td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+            <tr>
+                <td>Position:</td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+            <tr>
+                <td>Years Employed:</td>
+                <td>
+                    <input type="number">
+                </td>
+
+        </table>
+        <br>
+        <table border="1">
+            <th colspan="2">Previous Employer</th>
+            <tr>
+                <td>Company Name:</td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+            <tr>
+                <td>Position:</td>
+                <td>
+                    <input type="text">
+                </td>
+            </tr>
+            <tr>
+                <td>Years Employed:</td>
+                <td>
+                    <input type="number">
+                </td>
+
+        </table>
+
+    </fieldset>
+    <fieldset>
+        <legend>Submit Application</legend>
+        <table border="1">
+            <tr>
+                <td> <input type="checkbox">
+                    <label for=""> I certify that all the information provided is correct.</label>
+                </td>
+            </tr>
+            <tr>
+
+                <td>
+                    <center>
+                        <button type="submit">Submit Application</button>
+                        <button type="reset">Clear Form</button>
+                    </center>
+                </td>
+
+            </tr>
+        </table>
+    </fieldset>
+    <h1>HTML Input Field Demonstration</h1>
+    <p>This page demonstrates various HTML input fields without using a form element. While forms are typically used to submit data, input fields can be used independently for various UI interactions.</p>
+    <fieldset>
+        <legend>Text Input Types</legend>
+        <h3>Basic Text Input</h3>
+        <label for="">Text Input:</label>
+        <input type="text" placeholder="Enter Some Text">
+         <h3>Password Input</h3>
+        <label for="">Password Input:</label>
+        <input type="password" placeholder="Enter password">
+         <h3>Email Input</h3>
+        <label for="">Email Input:</label>
+        <input type="email" placeholder="example@domain.com">
+         <h3>Search Input</h3>
+        <label for="">Search Input:</label>
+        <input type="text" placeholder="Search">
+         <h3>URL Input</h3>
+        <label for="">URL Input:</label>
+        <input type="url" placeholder="https://example.com">
+        <h3>Telephone Input</h3>
+        <label for="">Telephone Input:</label>
+        <input type="number" placeholder="(123)-456-7890">
+    </fieldset>
+    <fieldset>
+        <legend>Numeric Input Types</legend>
+         <h3>Number Input</h3>
+        <label for="">Number Input:</label>
+        <input type="number" placeholder="50" readonly>
+        <h3>Range Slider</h3>
+        <label for="">Range Input (Slider):</label>
+        <input type="range" id="range" name="range" min="0" max="100" oninput="output.value = this.value">
+        <output id="output">50</output>
+
+    </fieldset>
+    <fieldset>
+        <legend>Date and Time Input Types</legend>
+        <h3>Date Input</h3>
+        <label for="">Date Input:</label>
+        <input type="date" >
+         <h3>Time Input</h3>
+        <label for="">Time Input:</label>
+        <input type="time">
+         <h3>DateTime-Local Input</h3>
+        <label for="">DateTime-Local Input:</label>
+        <input type="datetime-local">
+         <h3>Month Input</h3>
+        <label for="">Month Input:</label>
+        <input type="month">
+         <h3>Week Input</h3>
+        <label for="">Week Input:</label>
+        <input type="week">
+    </fieldset>
+    <fieldset>
+        <legend>Selection Input Types</legend>
+        <h3>Checkbox Inputs</h3>
+        <input type="checkbox">
+        <label for="">Reading</label>
+        <br>
+        <input type="checkbox">
+        <label for="">Sports</label>
+        <br>
+        <input type="checkbox">
+        <label for="">Music</label>
+        <h3>Color Picker</h3>
+        <label for="">Color Input:</label>
+        <input type="color" value="#0000FF">
+    </fieldset>
+    <fieldset>
+        <legend>Special Input Types</legend>
+        <h3>File Input</h3>
+        <label for="">File Input:</label>
+        <input type="file">
+        <h3>Multiple Files Input</h3>
+        <label for="">Multiple Files Input:</label>
+        <input type="file" multiple>
+         <h3>Hidden Input (Not Visible)</h3>
+        <label for=""><i>Note: There is a hidden input field above with value "hidden-value" but it's not visible.</i></label>
+        <input type="hidden">
+    </fieldset>
+    <fieldset>
+        <legend>Input Attributes Demonstration</legend>
+        <h3>Required Attribute</h3>
+        <label for="">Required Input:</label>
+        <input type="text" placeholder="This field is required" required>
+        <h3>Readonly Attribute</h3>
+        <label for="">Readonly Input:</label>
+        <input type="text" placeholder="Cannot be modified" readonly>
+        <h3>Disabled Attribute</h3>
+        <label for="">Disabled Input:</label>
+        <input type="text" placeholder="This field is disabled" disabled>
+        <h3>Pattern Attribute</h3>
+        <label for="">Pattern Input(only 3 digits):</label>
+        <input type="number" id="num" oninput="if(this.value.length > 3) this.value = this.value.slice(0, 3);" placeholder="Enter 3 Digits">
+        <h3>Autocomplete Attribute</h3>
+        <label for="">Autocomplete Input:</label>
+        <input type="text" name="lastName" autocomplete="given-name" placeholder="Try typing your name">
+        <h3>Autofocus Attribute</h3>
+        <label for="">Autofocus Input</label>
+        <input type="text" name="username" autofocus placeholder="This gets focus when page">
+    </fieldset>
+    <fieldset>
+        <legend>Related Output Elements</legend>
+        <h3>Output Element</h3>
+         <form oninput="sum.value = Number(a.value) + Number(b.value)">
+         <input type="number" id="a" name="a" value="0"> +
+         <input type="number" id="b" name="b" value="0"> =
+         <output name="sum" for="a b">0</output>
+         </form>
+         <h3>Progress Element</h3>
+         <label for="">Download Progress:</label>
+         <progress id="file" value="50" max="100" oninput="output.value = this.value"> 50% </progress>
+         <output id="output">50</output>
+
+         <h3>Meter Element</h3>
+         <label for="">Disk Usage:</label>
+         <meter value="75" min="0" max="100" oninput="output.value = this.value"></meter>
+         <output id="output">75%</output>
+
+    </fieldset>
+    <p>Note: Normally, these input fields would be wrapped in a < form>element with a submit button to send the data to a server. Without a form, these inputs still provide interactive elements but don't have a built-in submission mechanism.</p>
+    </form>
+    
+</body>
+
+</html>
